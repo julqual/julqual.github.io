@@ -1,0 +1,54 @@
+.images {
+    width: 400px;
+    height: auto;
+    overflow: visible;
+}
+
+#footballField {
+
+    border: 30px solid transparent;
+    border-image: url(../images/css_project/tic-tac-toe.png) 48 round;
+    filter: grayscale(100%);
+    
+}
+
+#penguins {
+    border: 2px solid black;
+    filter: sepia(100%);
+    border-radius: 50%;
+}
+
+#seagull {
+    background-image: linear-gradient(to bottom right, #87CEEB, #EAF7FF);
+
+}
+
+#butterfly {
+    filter: invert(75%);
+    border-radius:80px 0px  80px 0px / 80px 0px 80px 0px;
+}
+
+#dinosaur {
+    filter: drop-shadow(10px 10px 10px #000000) hue-rotate(90deg);
+}
+
+
+#stageContainer {
+    position: relative;
+    text-align: center;
+}
+
+#stageContainer p {
+    position: absolute;
+    top: 40%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    color: white;
+    font-size: 50px;
+    font-family: Arial, Helvetica, sans-serif;
+    text-shadow: 5px 5px 5px black;
+}
+
+#theaterStage {
+    filter: blur(2px);
+}
