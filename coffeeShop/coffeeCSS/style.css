@@ -1,0 +1,49 @@
+
+body {
+    background-color: #f5eee6;
+    color: #3e2723;
+    font-family: Arial, sans-serif;
+    margin: 20px;
+}
+
+h1 {
+    text-align: center;
+    background-color: #6f4e37;
+    color: white;
+    padding: 20px;
+}
+
+nav {
+    display: flex;
+    justify-content: center;
+    gap: 20px;
+}
+
+nav a {
+    color: #6f4e37;
+    text-decoration: none;
+    margin: 15px;
+    font-weight: bold;
+}
+
+nav a:hover {
+    color: #a0522d;
+}
+
+h2 {
+    color: #6f4e37;
+}
+
+p {
+    line-height: 1.6;
+}
+
+img {
+    border-radius: 8px;
+}
+
+.gallery {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 15px;
+}
